@@ -1,0 +1,16 @@
+# workspace colcon
+build/
+install/
+log/
+
+# simulador (clonado à parte, ver README)
+src/culling_games/
+
+# saídas geradas ao rodar os nós
+rota_parte1.json
+mapa_descoberto.csv
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
